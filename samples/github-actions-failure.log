@@ -1,0 +1,20 @@
+::group::Install dependencies
+Run npm ci
+npm ERR! code ERESOLVE
+npm ERR! ERESOLVE unable to resolve dependency tree
+Process completed with exit code 1.
+::endgroup::
+::group::Unit tests
+Run npm test
+FAIL test/payment.test.js
+AssertionError: expected 200 received 500
+Tests: 1 failed, 44 passed
+::endgroup::
+::group::E2E tests
+Run npm run test:e2e
+Retrying failed test attempt 2
+Error: timed out waiting for selector "#checkout"
+socket hang up
+Process completed with exit code 1.
+::endgroup::
+

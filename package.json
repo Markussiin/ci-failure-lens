@@ -1,0 +1,27 @@
+{
+  "name": "ci-failure-lens",
+  "version": "0.1.0",
+  "description": "A deterministic CI log triage tool with flaky-test signals, root-cause categories, and HTML reports.",
+  "type": "module",
+  "bin": {
+    "ci-failure-lens": "./bin/ci-failure-lens.js"
+  },
+  "scripts": {
+    "test": "node --test --test-isolation=none",
+    "check": "node --check bin/ci-failure-lens.js && node --check src/cli.js && node --check src/logReader.js && node --check src/parser.js && node --check src/classifier.js && node --check src/analyzer.js && node --check src/reporter.js && node --check src/htmlReport.js"
+  },
+  "keywords": [
+    "ci",
+    "logs",
+    "flaky-tests",
+    "developer-productivity",
+    "debugging",
+    "cli"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
+
